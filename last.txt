@@ -19,6 +19,9 @@ Monday, 30 November 2026
 assignment 4
 Assignment is due · ﺑﺤﻮث اﻟﻌﻤﻠﻴﺎت
 Add submission
+20:15
+Assignment
+Quiz closes · اﻟﻜﺘﺮوﻧﻴﺎت
 Skip Calendar
 Calendar
 List of courses
@@ -144,8 +147,10 @@ No events, Sunday, 29 November
 29
 
 
-1 event, Monday, 30 November
+3 events, Monday, 30 November
 30
   assignment 4 مستحق
+  Assignment يُفتح
+  Assignment يُغلق
 	 	 	 	 	 	 
 Full calendar  Import or export calendars
