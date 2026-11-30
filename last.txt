@@ -16,9 +16,9 @@ Sort by dates
 Search by activity type or name
 Monday, 30 November 2026
 00:00
+Overdue
 assignment 4
 Assignment is due · ﺑﺤﻮث اﻟﻌﻤﻠﻴﺎت
-Add submission
 20:15
 Assignment
 Quiz closes · اﻟﻜﺘﺮوﻧﻴﺎت
