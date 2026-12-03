@@ -19,6 +19,10 @@ Monday, 30 November 2026
 Overdue
 assignment 4
 Assignment is due · ﺑﺤﻮث اﻟﻌﻤﻠﻴﺎت
+Thursday, 10 December 2026
+20:30
+quiz 2
+Quiz closes · اﻟﻜﺘﺮوﻧﻴﺎت
 Skip Calendar
 Calendar
 List of courses
@@ -74,8 +78,10 @@ No events, Tuesday, 8 December
 No events, Wednesday, 9 December
 9
 	
-No events, Thursday, 10 December
+2 events, Thursday, 10 December
 10
+  quiz 2 يُفتح
+  quiz 2 يُغلق
 	
 No events, Friday, 11 December
 11
