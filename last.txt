@@ -19,6 +19,10 @@ Monday, 30 November 2026
 Overdue
 assignment 4
 Assignment is due · ﺑﺤﻮث اﻟﻌﻤﻠﻴﺎت
+Tuesday, 8 December 2026
+20:00
+Quiz (2)
+Quiz closes · ﻣﻌﺎدلات ﺗﻔﺎﺿﻠﻴﺔ
 Thursday, 10 December 2026
 20:30
 quiz 2
@@ -72,8 +76,10 @@ No events, Sunday, 6 December
 No events, Monday, 7 December
 7
 	
-No events, Tuesday, 8 December
+2 events, Tuesday, 8 December
 8
+  Quiz (2) يُفتح
+  Quiz (2) يُغلق
 	
 No events, Wednesday, 9 December
 9
