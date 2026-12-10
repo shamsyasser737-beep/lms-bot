@@ -78,8 +78,10 @@ No events, Monday, 7 December
   Quiz (2) يُفتح
   Quiz (2) يُغلق
 	
-No events, Wednesday, 9 December
+2 events, Wednesday, 9 December
 9
+  QUIZ 2 يُفتح
+  QUIZ 2 يُغلق
 	
 2 events, Thursday, 10 December
 10
