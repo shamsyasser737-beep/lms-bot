@@ -2,7 +2,7 @@ Skip to main content
 Home
 Dashboard
 My courses
-37
+40
 شC
 Edit mode
  
@@ -20,6 +20,10 @@ Monday, 30 November 2026
 Overdue
 assignment 4
 Assignment is due · ﺑﺤﻮث اﻟﻌﻤﻠﻴﺎت
+Wednesday, 16 December 2026
+19:50
+اختبار تعويضى لمنتصف الفصل الدراسى الاول فقط للطلاب اللذين تخلفوا عن اختبار منتصف الفصل
+Quiz closes · اﻟﻜﺘﺮوﻧﻴﺎت
 Skip Calendar
 Calendar
 List of courses
@@ -100,8 +104,10 @@ No events, Monday, 14 December
 No events, Tuesday, 15 December
 15
 	
-No events, Wednesday, 16 December
+2 events, Wednesday, 16 December
 16
+  اختبار تعويضى لمنتصف الفصل الدراسى الاول فقط للطلاب اللذين تخلفوا عن اختبار منتصف الفصل يُفتح
+  اختبار تعويضى لمنتصف الفصل الدراسى الاول فقط للطلاب اللذين تخلفوا عن اختبار منتصف الفصل يُغلق
 	
 No events, Thursday, 17 December
 17
