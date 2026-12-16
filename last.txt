@@ -2,7 +2,7 @@ Skip to main content
 Home
 Dashboard
 My courses
-48
+56
 شC
 Edit mode
  
@@ -15,10 +15,9 @@ Timeline
 All 
 Sort by dates 
 Search by activity type or name
-Wednesday, 16 December 2026
-19:50
-اختبار تعويضى لمنتصف الفصل الدراسى الاول فقط للطلاب اللذين تخلفوا عن اختبار منتصف الفصل
-Quiz closes · اﻟﻜﺘﺮوﻧﻴﺎت
+
+No activities require action
+
 Skip Calendar
 Calendar
 List of courses
