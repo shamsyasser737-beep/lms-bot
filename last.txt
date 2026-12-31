@@ -29,9 +29,9 @@ All courses
 ﺑﺤﻮث اﻟﻌﻤﻠﻴﺎت
 برمجة الحاسبات self
 New event
-◄   November
-December 2026
-January   ►
+◄   December
+January 2027
+February   ►
 Monday
 Mon	
 Tuesday
@@ -46,110 +46,101 @@ Saturday
 Sat	
 Sunday
 Sun
- 	
-No events, Tuesday, 1 December
+ 	 	 	 	
+No events, Friday, 1 January
 1
 	
-No events, Wednesday, 2 December
+No events, Saturday, 2 January
 2
 	
-No events, Thursday, 3 December
+No events, Sunday, 3 January
 3
-	
-No events, Friday, 4 December
+
+
+No events, Monday, 4 January
 4
 	
-No events, Saturday, 5 December
+No events, Tuesday, 5 January
 5
 	
-No events, Sunday, 6 December
+No events, Wednesday, 6 January
 6
-
-
-No events, Monday, 7 December
+	
+No events, Thursday, 7 January
 7
 	
-2 events, Tuesday, 8 December
+No events, Friday, 8 January
 8
-  Quiz (2) يُفتح
-  Quiz (2) يُغلق
 	
-2 events, Wednesday, 9 December
+No events, Saturday, 9 January
 9
-  QUIZ 2 يُفتح
-  QUIZ 2 يُغلق
 	
-2 events, Thursday, 10 December
+No events, Sunday, 10 January
 10
-  quiz 2 يُفتح
-  quiz 2 يُغلق
-	
-No events, Friday, 11 December
+
+
+No events, Monday, 11 January
 11
 	
-No events, Saturday, 12 December
+No events, Tuesday, 12 January
 12
 	
-No events, Sunday, 13 December
+No events, Wednesday, 13 January
 13
-
-
-No events, Monday, 14 December
+	
+No events, Thursday, 14 January
 14
 	
-No events, Tuesday, 15 December
+No events, Friday, 15 January
 15
 	
-2 events, Wednesday, 16 December
+No events, Saturday, 16 January
 16
-  اختبار تعويضى لمنتصف الفصل الدراسى الاول فقط للطلاب اللذين تخلفوا عن اختبار منتصف الفصل يُفتح
-  اختبار تعويضى لمنتصف الفصل الدراسى الاول فقط للطلاب اللذين تخلفوا عن اختبار منتصف الفصل يُغلق
 	
-No events, Thursday, 17 December
+No events, Sunday, 17 January
 17
-	
-No events, Friday, 18 December
+
+
+No events, Monday, 18 January
 18
 	
-No events, Saturday, 19 December
+No events, Tuesday, 19 January
 19
 	
-No events, Sunday, 20 December
+No events, Wednesday, 20 January
 20
-
-
-No events, Monday, 21 December
+	
+No events, Thursday, 21 January
 21
 	
-No events, Tuesday, 22 December
+No events, Friday, 22 January
 22
 	
-No events, Wednesday, 23 December
+No events, Saturday, 23 January
 23
 	
-No events, Thursday, 24 December
+No events, Sunday, 24 January
 24
-	
-No events, Friday, 25 December
+
+
+No events, Monday, 25 January
 25
 	
-No events, Saturday, 26 December
+No events, Tuesday, 26 January
 26
 	
-No events, Sunday, 27 December
+No events, Wednesday, 27 January
 27
-
-
-No events, Monday, 28 December
+	
+No events, Thursday, 28 January
 28
 	
-No events, Tuesday, 29 December
+No events, Friday, 29 January
 29
 	
-No events, Wednesday, 30 December
+No events, Saturday, 30 January
 30
 	
-No events, Thursday, 31 December
+No events, Sunday, 31 January
 31
-	 	 	 
 Full calendar  Import or export calendars
